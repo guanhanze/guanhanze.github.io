@@ -1,0 +1,137 @@
+
+/* General appearance */
+
+body {
+    background: white;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    padding-bottom: 8px;
+    margin: 0;
+}
+
+/* Overall layout */
+
+table#tlayout {
+    border: none;
+    border-collapse: separate;
+    background: white;
+    width: 100%;
+}
+
+/* Left navigation menu */
+
+#layout-menu {
+    background: #f6f6f6;
+    border: 1px solid #dddddd;
+    padding-top: 0.5em;
+    padding-left: 8px;
+    padding-right: 8px;
+    font-size: 1.0em;
+    width: auto;
+    white-space: nowrap;
+    text-align: left;
+    vertical-align: top;
+}
+
+#layout-menu a {
+    line-height: 1.5em;
+    margin-left: 0.5em;
+    color: #527bbd;
+}
+
+#layout-menu a.current {
+    color: #022b6d;
+    border-bottom: 1px gray solid;
+}
+
+div.menu-category {
+    border-bottom: 1px solid gray;
+    margin-top: 0.8em;
+    padding-top: 0.2em;
+    padding-bottom: 0.1em;
+    font-weight: bold;
+}
+
+div.menu-item {
+    padding-left: 0.5em;
+    text-indent: -0.5em;
+}
+
+/* Main content */
+
+#layout-content {
+    padding-top: 0.0em;
+    padding-left: 1.0em;
+    padding-right: 1.0em;
+    border: none;
+    background: white;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    color: #527bbd;
+    margin-top: 0.7em;
+    margin-bottom: 0.3em;
+    padding-bottom: 0.2em;
+    line-height: 1.0;
+    padding-top: 0.5em;
+    border-bottom: 1px solid #aaaaaa;
+}
+
+h1 {
+    font-size: 165%;
+}
+
+h2 {
+    font-size: 125%;
+}
+
+h3 {
+    font-size: 110%;
+    border-bottom: none;
+}
+
+/* Page title */
+
+div#toptitle {
+    padding-bottom: 0.2em;
+    margin-bottom: 1.5em;
+    border-bottom: 3px double gray;
+}
+
+div#toptitle h1 {
+    margin-bottom: 0;
+    padding-bottom: 0.1em;
+    padding-top: 0;
+    border-bottom: none;
+}
+
+/* Text and links */
+
+p {
+    margin-top: 0.0em;
+    margin-bottom: 0.8em;
+    padding: 0;
+    line-height: 1.3;
+}
+
+a {
+    color: #224b8d;
+    text-decoration: none;
+}
+
+a:hover {
+    border-bottom: 1px gray dotted;
+}
+
+ul {
+    padding-top: 0;
+    margin-top: 0.2em;
+}
+
+li {
+    margin-bottom: 0.3em;
+}
